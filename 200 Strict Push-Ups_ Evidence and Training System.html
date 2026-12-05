@@ -1,0 +1,612 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=claude:viewport-fit-sides content=cover><style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px);padding-left:env(safe-area-inset-left,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}</style><style>.md-table{overflow-x:auto}@media print{.md-table{overflow-x:visible}}</style><style>:root{color-scheme:light dark;--md-bg:#fff;--md-text:rgba(0,0,0,.8);--md-muted:rgba(0,0,0,.6);--md-fill:rgba(0,0,0,.04);--md-fill-strong:rgba(0,0,0,.06);--md-rule:rgba(0,0,0,.1);--md-rule-strong:rgba(0,0,0,.16);--md-link:hsl(210 100% 45%)}@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){--md-bg:#0d0d0d;--md-text:rgba(255,255,255,.85);--md-muted:rgba(255,255,255,.6);--md-fill:rgba(255,255,255,.06);--md-fill-strong:rgba(255,255,255,.09);--md-rule:rgba(255,255,255,.14);--md-rule-strong:rgba(255,255,255,.22);--md-link:hsl(210 100% 72%)}}:root[data-theme="dark"]{color-scheme:dark;--md-bg:#0d0d0d;--md-text:rgba(255,255,255,.85);--md-muted:rgba(255,255,255,.6);--md-fill:rgba(255,255,255,.06);--md-fill-strong:rgba(255,255,255,.09);--md-rule:rgba(255,255,255,.14);--md-rule-strong:rgba(255,255,255,.22);--md-link:hsl(210 100% 72%)}:root[data-theme="light"]{color-scheme:light}@media print{:root,:root[data-theme="dark"]{color-scheme:light;--md-bg:#fff;--md-text:rgba(0,0,0,.8);--md-muted:rgba(0,0,0,.6);--md-fill:rgba(0,0,0,.04);--md-fill-strong:rgba(0,0,0,.06);--md-rule:rgba(0,0,0,.1);--md-rule-strong:rgba(0,0,0,.16);--md-link:hsl(210 100% 45%)}}body{background:var(--md-bg);color:var(--md-text);max-width:720px;margin:0 auto;padding:32px;display:flex;flex-direction:column;gap:10px;font:14px/1.55 -apple-system,BlinkMacSystemFont,'SF Pro','Segoe UI',sans-serif;overflow-wrap:break-word}body>:first-child{margin-top:0}h1,h2,h3,h4,h5,h6{margin:6px 0 0;line-height:1.25;font-weight:600;text-wrap:balance}h1{font-size:1.35em}h2{font-size:1.15em;color:var(--md-muted)}h3,h4,h5,h6{font-size:1em}p,ul,ol,blockquote,table,pre,hr{margin:0}strong{font-weight:600}a{color:var(--md-link);text-decoration:none}a:hover{text-decoration:underline}ul,ol{display:flex;flex-direction:column;gap:6px;padding-inline-start:22px}ul{list-style:disc}ol{list-style:decimal}li[dir]{text-align:start}:is(li,td,th)>*+:is(p,ul,ol,blockquote){margin-top:6px}blockquote{display:flex;flex-direction:column;gap:10px;border-inline-start:2px solid var(--md-rule);padding-inline-start:10px;color:var(--md-muted)}:not(pre)>code{background:var(--md-fill);padding:1px 3px;border-radius:4px;font:.92em 'SF Mono',ui-monospace,Menlo,Consolas,monospace}a>code{background:none;color:inherit}pre{background:var(--md-fill);padding:10px 12px;border-radius:6px;overflow-x:auto;font:12px/1.5 'SF Mono',ui-monospace,Menlo,Consolas,monospace;margin-block:4px}pre code{background:none;padding:0;font:inherit}[dir=rtl] pre{direction:ltr;text-align:left}[dir=rtl] code{direction:ltr;unicode-bidi:isolate}table{width:100%;border-collapse:separate;border-spacing:2px;font:inherit}th,td{padding:6px 8px;border-radius:3px;text-align:start;vertical-align:top}th{background:var(--md-fill-strong);font-weight:600}td{background:var(--md-fill)}:is(th,td) :not(pre)>code{background:transparent}hr{border:0;border-top:1px solid var(--md-rule-strong);margin-block:10px}img{max-width:100%;height:auto;border-radius:4px}</style>
+</head><body>
+<h1>200 Strict Push-Ups: Evidence-Informed Training System</h1>
+<p>Version 1.0.0, 28 Nov 2026. Companion to <code>pushup200_program.json</code> (the full 40-level database). This is a performance-training program, not medical treatment.</p>
+<h2>How to read the evidence</h2>
+<p>No study I could find tests a progression to 200 consecutive push-ups. Everything below is extrapolated from general resistance-training, muscular-endurance and push-up research. Ratings: <strong>Strong</strong>, <strong>Moderate</strong>, <strong>Weak</strong>, <strong>Indirect</strong> (different population or outcome), <strong>Insufficient</strong>, <strong>Absent</strong>. Sources I opened and read in this session are linked. Anything not in that list (pain-monitoring thresholds, test-retest noise assumptions, relative push-up loads) is a <strong>coaching assumption</strong> and is labeled as such.</p>
+<hr>
+<h1>PART A: Scientific evidence</h1>
+<div class="md-table" role="group" aria-label="Table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>Evidence</th>
+<th>Rating</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Muscle-strengthening at least 2 days/week for health</td>
+<td>WHO 2020 guidelines: strong recommendation, moderate certainty (<a href="https://pmc.ncbi.nlm.nih.gov/articles/7719906/">Bull et al.</a>). A guideline comparison table lists ACSM as 2–3 days per muscle group (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9185660/table/T1">BMJ Open Sport Exerc Med 2022</a>).</td>
+<td>Strong (health), Indirect (performance)</td>
+</tr>
+<tr>
+<td>3 push-up days/week at low levels, 4 (one light) at high levels</td>
+<td>ACSM 2009 progression models: 2–3 d/wk for novice and intermediate, 4–5 for advanced (<a href="https://pubmed.ncbi.nlm.nih.gov/19204579/">abstract</a>). Higher per-muscle frequency showed larger hypertrophy effect sizes, but frequency-matched volume comparisons were underpowered (<a href="https://pubmed.ncbi.nlm.nih.gov/27102172/">Schoenfeld 2016</a>). A 2024 dose-response meta-analysis found frequency had limited predictive power across heterogeneous studies (<a href="https://link.springer.com/content/pdf/10.1007/s40279-024-02006-3.pdf">Sports Med 2024</a>).</td>
+<td>Moderate, Indirect</td>
+</tr>
+<tr>
+<td>Mostly submaximal sets; failure only in tests</td>
+<td>Meta-analysis found a trivial, borderline advantage for failure on hypertrophy and no evidence it is required (<a href="https://pubmed.ncbi.nlm.nih.gov/36334240/">Refalo 2023</a>). No difference for strength; when volume was not equated, non-failure favored strength (<a href="https://doaj.org/article/dc36ba7ccd994798964f66b93bd8f662">Grgic 2022</a>). Both are about hypertrophy/strength, not endurance.</td>
+<td>Moderate, Indirect</td>
+</tr>
+<tr>
+<td>Prescribe reps as a percent of tested max; use RIR as a check</td>
+<td>RIR is reliable for bench press and deadlift prescription (<a href="https://pubmed.ncbi.nlm.nih.gov/36135029/">Lovegrove 2022</a>), but accuracy falls as reps rise and relative load falls, and improves nearer failure and for upper-limb work (<a href="https://dspace.uevora.pt/rdpc/bitstream/10174/39438/1/2025%20Russo%20et%20al.%20Factors%20influencing%20the%20accuracy%20of%20the%20repetition%20in%20reserve%20scale%20in%20resistance%20training%20%20a%20systematic%20review.pdf">Russo 2025 review</a>; <a href="https://sportrxiv.org/index.php/server/preprint/download/67/101/84">Halperin 2021 preprint</a>, heterogeneity very high). High-rep sets are exactly where RIR is least reliable.</td>
+<td>Weak, Indirect</td>
+</tr>
+<tr>
+<td>Varying volume and intensity over time</td>
+<td>ACSM 2009: systematic variation is most effective long-term; classical (linear) periodization was superior for local muscular endurance when volume and intensity were equated.</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>Short-to-moderate rests for endurance, longer for strength work</td>
+<td>ACSM 2009: high reps at moderate loads with short rests for endurance; 2–3 min between multi-set strength bouts.</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>Push-ups train like a low-load exercise</td>
+<td>Push-ups at about 40% of bench 1RM, taken to failure, produced similar muscle thickness and strength gains as bench press in 8 weeks, but muscle endurance did not change in either group (small trial, untrained men) (<a href="https://pubmed.ncbi.nlm.nih.gov/29541130/">Kikuchi 2017</a>). Suggests endurance needs specific, long-set work.</td>
+<td>Weak</td>
+</tr>
+<tr>
+<td>No unstable-surface push-ups</td>
+<td>Unstable surfaces did not improve strength or push-up endurance more than stable ones (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3537455">trial</a>).</td>
+<td>Weak</td>
+</tr>
+<tr>
+<td>Weighted push-ups for strength reserve</td>
+<td>Rests on the general finding that higher-load training gives larger strength gains (<a href="https://link.springer.com/content/pdf/10.1007/s40279-024-02006-3.pdf">cited in the 2024 meta-analysis</a>) plus the logic that stronger muscles work at a lower fraction of capacity per rep. No push-up-specific endurance trial.</td>
+<td>Indirect, Weak</td>
+</tr>
+<tr>
+<td>No calendar-based deloads; trigger-based deloads</td>
+<td>Deloading is defined by expert consensus, not trials (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10511399/">Bell 2023 Delphi</a>). A 9-week RCT in trained people found a full-rest deload week did not improve muscle size, local endurance or power, and strength gains favored continuous training (<a href="https://peerj.com/articles/16777">PeerJ 2024</a>).</td>
+<td>Insufficient</td>
+</tr>
+<tr>
+<td>Diminishing returns at higher baseline endurance</td>
+<td>In a school circuit-training RCT, the benefit shrank as baseline endurance rose (<a href="https://pubmed.ncbi.nlm.nih.gov/37189975/">Children 2023</a>). Children, so very indirect.</td>
+<td>Indirect</td>
+</tr>
+<tr>
+<td>Health value of push-up capacity</td>
+<td>In 1,104 active male firefighters, more than 40 push-ups was associated with fewer cardiovascular events over 10 years (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6484614">Yang 2019</a>). Observational, men, middle-aged, and says nothing about benefits above 40.</td>
+<td>Weak</td>
+</tr>
+<tr>
+<td>Testing intervals (7/14/21 days), confirmation rule, drop thresholds (5%/10%/20%)</td>
+<td>No trials. Chosen so a test cannot be mistaken for noise and test fatigue stays small relative to training.</td>
+<td>Insufficient (coaching assumption)</td>
+</tr>
+<tr>
+<td>A 200-rep progression model</td>
+<td>None exists.</td>
+<td><strong>Absent</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Weekly volume increase cap (15%)</strong>, the <strong>pain bands</strong>, the <strong>3 s pause limit</strong> and <strong>incline heights</strong> are coaching assumptions. The &quot;10% rule&quot; is popular but I did not find trial support, so I did not claim one.</p>
+<hr>
+<h1>PART B: Training system</h1>
+<p><strong>Optimization principle:</strong> maximize rate of progress subject to safety, recovery, adherence and sustainable training. When two options progress similarly, pick the safer one.</p>
+<h2>Levels versus milestones (no overlap)</h2>
+<ul>
+<li><code>current_max</code> = the most recent valid standardized test result, in reps.</li>
+<li><code>current_level = min(40, floor(current_max / 5) + 1)</code></li>
+<li><code>target_milestone = 5 × current_level</code>. Level 40 targets 200.</li>
+<li><code>next_milestone</code> = the first milestone not yet certified = <code>target_milestone</code>. After advancing, it becomes the one after.</li>
+<li>Example: current_max 63 gives level 13, target and next milestone 65, following milestone 70.</li>
+<li>Max 0–4 is level 1, 5–9 is level 2, and 195–199 is level 40. Ranges never overlap.</li>
+</ul>
+<h2>Weekly frequency (levels 1–16: 3 push-up days; 17–40: 4)</h2>
+<p>Three spaced sessions satisfy ACSM's 2–3 d/wk for novices and intermediates and leave 48 h between demanding sessions. From level 17 a fourth session is added, but it is deliberately light (RIR 6 or more, paced technique, about 14% of weekly volume). I rejected 5–6 days because I found no evidence of added benefit and overuse risk and adherence cost rise. Two optional non-push-up support days cover aerobic work (WHO 150 min/week moderate) and lower body.</p>
+<h2>Session types</h2>
+<ul>
+<li><strong>Strength / skill:</strong> tempo, paused or weighted reps at RIR 2–3, long rests (120–180 s).</li>
+<li><strong>Volume:</strong> straight sets at about 25–55% of max per set (falling with level), RIR 3, rests shortening from 90 s to 45 s.</li>
+<li><strong>Endurance:</strong> clusters (levels 5–8) then EMOM density (9+), RIR 3.</li>
+<li><strong>Technique (levels 17+):</strong> paced sets at 2.0 s/rep, RIR 6 or more.</li>
+<li><strong>Specificity (levels 25+, alternate weeks):</strong> one or two long paced sets at RIR 4.</li>
+<li><strong>Test:</strong> replaces a session; see below.</li>
+</ul>
+<h2>Failure, RIR and RPE</h2>
+<ul>
+<li>RIR 3: default for volume and endurance work.</li>
+<li>RIR 2: strength and weighted work; end of long sets at low levels.</li>
+<li>RIR 1: one set per cycle at levels 9–24 only, capped at 85% of max; never at 25+, where the set would last minutes.</li>
+<li>RIR 0: tests only.</li>
+<li>Because RIR is unreliable in long sets, reps are percent-of-max (objective), with RIR as a safety check. If logged RIR is 2 or more below target, the algorithm treats it as overload.</li>
+</ul>
+<h2>Testing</h2>
+<ul>
+<li>Weekly through level 6 (cheap: under 30 reps), every 14 days for levels 7–24, every 21 days for 25–40.</li>
+<li>Test replaces a session, and the sessions earlier that week are reduced (50–70% volume). Required rest since the last non-light session: 48 h (levels 1–16), 72 h (17–32), 96 h (33–40). First session after a test waits 24/48/72 h by level group.</li>
+<li><strong>No one-rep promotions.</strong> Advancement needs two valid tests, at least 5/10/14 days apart, both at or above the target milestone (<code>confirmed_max = min(last two tests)</code>), plus: at least 80% of sessions completed in 14 days (85% from level 25), pain 2 or less, fatigue 6 or less, recovery 5 or more, average RPE 8.5 or less. Levels can be skipped by at most 3/2/1 (levels 1–12/13–32/33–40).</li>
+</ul>
+<h2>Progressive overload order</h2>
+<p>Consistency, then percent-of-max reps, then sets, then shorter rest, then load or harder variation, and only then one near-failure set. Stagnation adds +2% to percent prescriptions per cycle (cap +6%) if completion and RPE were good.</p>
+<h2>Variations (each has one job)</h2>
+<p>Incline (levels 1–4): scales load, graded by height. Eccentric/negatives (1–3): strength for first floor reps. Tempo (4–8): control. Paused (3–40): bottom-range strength and a defense against shortening range of motion. Close-grip (9–28): triceps endurance. Weighted (13–40): strength reserve, capped at 25% body weight. Excluded: knee, wide, decline, unstable and plyometric push-ups (reasons in the JSON).</p>
+<h2>Accessories</h2>
+<p>Recommended: rows, band pull-aparts, planks, scapular push-ups, aerobic work, bodyweight squat/hinge. Optional: band external rotation, loaded wrist extension, triceps pushdowns. Unnecessary: shoulder press, chest fly, heavy bench. Accessories stay at RIR 3 or more, under 12 minutes, none before a test.</p>
+<h2>Deloads</h2>
+<p>None on a calendar. Deloads (7 days, 50% volume, RIR 4 or more, no failure, no tests) trigger from the rules in Part E. Two deloads within 56 days means the plan, sleep or health needs review.</p>
+<hr>
+<h1>PART C: Levels, beginners, advanced, safety</h1>
+<h2>Overview of all 40 levels</h2>
+<p>Weekly volume is push-up reps in a build week at the middle of the level's range (level B shows the second build week where one exists). Test weeks carry about 40% of that. Each level in the JSON has its own sessions, sets, reps rule, RIR, rest, tempo, warm-up, test, advancement, regression and recovery rules.</p>
+<div class="md-table" role="group" aria-label="Table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Max range</th>
+<th>Target</th>
+<th>Days</th>
+<th>Test every</th>
+<th>Build-week reps</th>
+<th>Phase</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0–4</td>
+<td>5</td>
+<td>3</td>
+<td>7 d</td>
+<td>82</td>
+<td>Foundation</td>
+</tr>
+<tr>
+<td>2</td>
+<td>5–9</td>
+<td>10</td>
+<td>3</td>
+<td>7 d</td>
+<td>106</td>
+<td>Foundation</td>
+</tr>
+<tr>
+<td>3</td>
+<td>10–14</td>
+<td>15</td>
+<td>3</td>
+<td>7 d</td>
+<td>92</td>
+<td>Foundation</td>
+</tr>
+<tr>
+<td>4</td>
+<td>15–19</td>
+<td>20</td>
+<td>3</td>
+<td>7 d</td>
+<td>105</td>
+<td>Foundation</td>
+</tr>
+<tr>
+<td>5</td>
+<td>20–24</td>
+<td>25</td>
+<td>3</td>
+<td>7 d</td>
+<td>134</td>
+<td>Base endurance</td>
+</tr>
+<tr>
+<td>6</td>
+<td>25–29</td>
+<td>30</td>
+<td>3</td>
+<td>7 d</td>
+<td>161</td>
+<td>Base endurance</td>
+</tr>
+<tr>
+<td>7</td>
+<td>30–34</td>
+<td>35</td>
+<td>3</td>
+<td>14 d</td>
+<td>184</td>
+<td>Base endurance</td>
+</tr>
+<tr>
+<td>8</td>
+<td>35–39</td>
+<td>40</td>
+<td>3</td>
+<td>14 d</td>
+<td>207</td>
+<td>Base endurance</td>
+</tr>
+<tr>
+<td>9</td>
+<td>40–44</td>
+<td>45</td>
+<td>3</td>
+<td>14 d</td>
+<td>276</td>
+<td>Base endurance</td>
+</tr>
+<tr>
+<td>10</td>
+<td>45–49</td>
+<td>50</td>
+<td>3</td>
+<td>14 d</td>
+<td>304</td>
+<td>Base endurance</td>
+</tr>
+<tr>
+<td>11</td>
+<td>50–54</td>
+<td>55</td>
+<td>3</td>
+<td>14 d</td>
+<td>336</td>
+<td>Base endurance</td>
+</tr>
+<tr>
+<td>12</td>
+<td>55–59</td>
+<td>60</td>
+<td>3</td>
+<td>14 d</td>
+<td>350</td>
+<td>Base endurance</td>
+</tr>
+<tr>
+<td>13</td>
+<td>60–64</td>
+<td>65</td>
+<td>3</td>
+<td>14 d</td>
+<td>381</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>14</td>
+<td>65–69</td>
+<td>70</td>
+<td>3</td>
+<td>14 d</td>
+<td>401</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>15</td>
+<td>70–74</td>
+<td>75</td>
+<td>3</td>
+<td>14 d</td>
+<td>414</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>16</td>
+<td>75–79</td>
+<td>80</td>
+<td>3</td>
+<td>14 d</td>
+<td>426</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>17</td>
+<td>80–84</td>
+<td>85</td>
+<td>4</td>
+<td>14 d</td>
+<td>467</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>18</td>
+<td>85–89</td>
+<td>90</td>
+<td>4</td>
+<td>14 d</td>
+<td>486</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>19</td>
+<td>90–94</td>
+<td>95</td>
+<td>4</td>
+<td>14 d</td>
+<td>508</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>20</td>
+<td>95–99</td>
+<td>100</td>
+<td>4</td>
+<td>14 d</td>
+<td>517</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>21</td>
+<td>100–104</td>
+<td>105</td>
+<td>4</td>
+<td>14 d</td>
+<td>531</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>22</td>
+<td>105–109</td>
+<td>110</td>
+<td>4</td>
+<td>14 d</td>
+<td>531</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>23</td>
+<td>110–114</td>
+<td>115</td>
+<td>4</td>
+<td>14 d</td>
+<td>553</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>24</td>
+<td>115–119</td>
+<td>120</td>
+<td>4</td>
+<td>14 d</td>
+<td>567</td>
+<td>Strength-endurance</td>
+</tr>
+<tr>
+<td>25</td>
+<td>120–124</td>
+<td>125</td>
+<td>4</td>
+<td>21 d</td>
+<td>471 / 313</td>
+<td>Fatigue resistance</td>
+</tr>
+<tr>
+<td>26</td>
+<td>125–129</td>
+<td>130</td>
+<td>4</td>
+<td>21 d</td>
+<td>485 / 318</td>
+<td>Fatigue resistance</td>
+</tr>
+<tr>
+<td>27</td>
+<td>130–134</td>
+<td>135</td>
+<td>4</td>
+<td>21 d</td>
+<td>491 / 327</td>
+<td>Fatigue resistance</td>
+</tr>
+<tr>
+<td>28</td>
+<td>135–139</td>
+<td>140</td>
+<td>4</td>
+<td>21 d</td>
+<td>492 / 333</td>
+<td>Fatigue resistance</td>
+</tr>
+<tr>
+<td>29</td>
+<td>140–144</td>
+<td>145</td>
+<td>4</td>
+<td>21 d</td>
+<td>474 / 318</td>
+<td>Fatigue resistance</td>
+</tr>
+<tr>
+<td>30</td>
+<td>145–149</td>
+<td>150</td>
+<td>4</td>
+<td>21 d</td>
+<td>474 / 324</td>
+<td>Fatigue resistance</td>
+</tr>
+<tr>
+<td>31</td>
+<td>150–154</td>
+<td>155</td>
+<td>4</td>
+<td>21 d</td>
+<td>492 / 333</td>
+<td>Fatigue resistance</td>
+</tr>
+<tr>
+<td>32</td>
+<td>155–159</td>
+<td>160</td>
+<td>4</td>
+<td>21 d</td>
+<td>492 / 339</td>
+<td>Fatigue resistance</td>
+</tr>
+<tr>
+<td>33</td>
+<td>160–164</td>
+<td>165</td>
+<td>4</td>
+<td>21 d</td>
+<td>483 / 378</td>
+<td>Specificity</td>
+</tr>
+<tr>
+<td>34</td>
+<td>165–169</td>
+<td>170</td>
+<td>4</td>
+<td>21 d</td>
+<td>483 / 394</td>
+<td>Specificity</td>
+</tr>
+<tr>
+<td>35</td>
+<td>170–174</td>
+<td>175</td>
+<td>4</td>
+<td>21 d</td>
+<td>480 / 410</td>
+<td>Specificity</td>
+</tr>
+<tr>
+<td>36</td>
+<td>175–179</td>
+<td>180</td>
+<td>4</td>
+<td>21 d</td>
+<td>497 / 430</td>
+<td>Specificity</td>
+</tr>
+<tr>
+<td>37</td>
+<td>180–184</td>
+<td>185</td>
+<td>4</td>
+<td>21 d</td>
+<td>497 / 372</td>
+<td>Specificity</td>
+</tr>
+<tr>
+<td>38</td>
+<td>185–189</td>
+<td>190</td>
+<td>4</td>
+<td>21 d</td>
+<td>501 / 384</td>
+<td>Specificity</td>
+</tr>
+<tr>
+<td>39</td>
+<td>190–194</td>
+<td>195</td>
+<td>4</td>
+<td>21 d</td>
+<td>446 / 369</td>
+<td>Peak/taper</td>
+</tr>
+<tr>
+<td>40</td>
+<td>195–199</td>
+<td>200</td>
+<td>4</td>
+<td>21 d</td>
+<td>392 / 355</td>
+<td>Peak/taper</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Beginners (0–19)</h2>
+<ul>
+<li>Starting at 0: a one-time placement finds the highest surface where 5 valid reps are possible. Heights: 100, 85, 70, 55, 40, 25 cm, then floor. Lower one step after 2 consecutive sessions of 3×10 at RIR 3 or more.</li>
+<li>Floor negatives (4 s lowering) begin once the surface is 40 cm or lower. At 25 cm with 3×10 and 3×3 controlled negatives, a floor test sets <code>current_max</code>.</li>
+<li>Incline is main work only through level 3. From level 4 it is not used.</li>
+<li>Level 2 (5–9) and 3 (10–14) use floor singles, paused reps, clusters and short incline back-off sets. Level 4 (15–19) is tempo, volume and clusters.</li>
+</ul>
+<h2>Advanced (100+)</h2>
+<p>Past 100 reps, strength per rep is not the main limit. Volume plateaus near 480–500 reps/week rather than climbing (about 2.7–3.0× max per week at levels 33–38, tapering at 39–40), because more volume mostly adds fatigue. Instead: weighted work for reserve, EMOM density for fatigue resistance, long paced sets (1 set at 35% of max at level 25 up to 80% at level 40) for rhythm, breathing and tolerance, and light paced technique days. Level 39–40 taper volume by 10%/20%. The full 200 is attempted at most once per 21-day cycle.</p>
+<h2>Safety logic</h2>
+<ul>
+<li>Pre-start screen: heart, lung, kidney, metabolic disease; exertional chest pain or fainting; uncontrolled blood pressure; recent upper-limb or neck injury; pregnancy or recent childbirth. Any yes means medical clearance first.</li>
+<li><strong>Stop and seek medical evaluation:</strong> chest pain or pressure; fainting or near-fainting; dizziness lasting over 2 min; unusual breathlessness lasting over 10 min; racing or irregular heartbeat at rest after exercise; numbness, tingling or weakness in arm or hand; vision change or severe headache; unusual swelling, redness or warmth; sudden sharp pain or a pop with loss of function; dark urine with severe muscle pain and swelling; pain 7+ (0–10); pain 4+ lasting 14 days; night or rest joint pain.</li>
+<li><strong>Pain bands (0–10):</strong> 0–2 continue if settled within 24 h; 3–4 stop that exercise, cut volume to 60%, swap variation (shoulder or elbow: remove weighted, close-grip); 5–6 suspend push-ups 7 days, and if pain is 3 or more at recheck, seek evaluation; 7+ seek evaluation.</li>
+<li>Illness: no training with fever or below-the-neck symptoms; resume at 60% volume after 24 h symptom-free.</li>
+<li>Wrist: handles allowed in training only; tests use flat hands.</li>
+</ul>
+<h2>Fatigue management</h2>
+<ul>
+<li>Slight drop with normal recovery: continue.</li>
+<li>Single substantial drop: reduce volume to 70%, retest in 7 days.</li>
+<li>Severe or repeated drops, very high fatigue, or very low recovery: 7-day deload.</li>
+<li>Retest below 90% of best after a deload: regress one level.</li>
+<li>Joint pain: safety protocol above.</li>
+</ul>
+<hr>
+<h1>PART E: Adaptive algorithm</h1>
+<p>Inputs: current_level, current_max, previous_max, best_max, target_milestone, new_test_available, last two valid tests, session_rpe_avg, rir_avg_key_sets, pain_max, pain_next_day_max, pain history counters, fatigue_score, recovery_score, sleep_hours_avg_7d, completed and planned sessions, days_since_last_session, tests_since_best, illness_flag, red_flags.</p>
+<p>Derived:</p>
+<pre><code>completion_ratio     = planned &gt; 0 ? completed / planned : 1
+drop_abs             = previous_max - current_max
+slight_drop_abs      = max(2, ceil(0.05 * previous_max))
+substantial_drop_abs = max(3, ceil(0.10 * previous_max))
+severe_drop_abs      = max(5, ceil(0.20 * previous_max))
+confirmed_max        = min(latest_two_valid_tests)
+recovery_poor        = recovery_score &lt;= 4 or fatigue_score &gt;= 7
+recovery_good        = recovery_score &gt;= 6 and fatigue_score &lt;= 5
+</code></pre>
+<p>Decision order (first match wins; safety always first):</p>
+<pre><code>R01 red_flags not empty                          -&gt; STOP_AND_SEEK_MEDICAL_EVALUATION
+R02 pain_max &gt;= 7 or pain_days_ge4 &gt;= 14         -&gt; STOP_AND_SEEK_MEDICAL_EVALUATION
+R03 pain_max &gt;= 5 or 3 sessions in a row of 3-4  -&gt; DELOAD (push-ups suspended 7 d, retest in 14 d)
+R04 pain_max &gt;= 3 or pain_next_day_max &gt;= 3      -&gt; REDUCE_VOLUME (x0.6, drop painful variation)
+R05 illness_flag                                 -&gt; DELOAD (resume x0.6)
+R06 days_since_last_session &gt;= 29                -&gt; REDUCE_VOLUME (x0.5, retest, reassign level)
+R07 days_since_last_session &gt;= 15                -&gt; REDUCE_VOLUME (x0.7, retest in 14 d)
+R08 days_since_last_session &gt;= 8                 -&gt; REPEAT_WEEK (x0.85)
+R09 fatigue &gt;= 8 on two check-ins, or recovery &lt;= 3 for 3 days, or RPE &gt;= 9 on 2 sessions
+                                                 -&gt; DELOAD
+R10 new test and (drop_abs &gt;= severe or 2 substantial drops in a row)
+                                                 -&gt; DELOAD, retest in 14 d; if still &lt; 90% of best, level -1
+R11 new test and drop_abs &gt;= substantial         -&gt; REDUCE_VOLUME (x0.7, retest in 7 d)
+R12 new test and drop_abs &gt;= slight and recovery_poor -&gt; REDUCE_VOLUME (x0.85)
+R13 completion_ratio &lt; 0.67                      -&gt; REPEAT_WEEK
+R14 fatigue &gt;= 7 or recovery &lt;= 4                -&gt; REDUCE_VOLUME (x0.7 for 2 sessions)
+R15 new test and tests_since_best &gt;= 3 and recovery_poor -&gt; DELOAD
+R16 new test and tests_since_best &gt;= 3 and recovery_good -&gt; STAY (+2% percent offset, cap +6%)
+R17 new test and confirmed_max &gt;= target_milestone and completion_ratio &gt;= 0.8
+    and pain_max &lt;= 2 and fatigue &lt;= 6 and recovery &gt;= 5 and rpe_avg &lt;= 8.5
+                                                 -&gt; ADVANCE
+    new_level = min(40, level + max_level_jump, floor(confirmed_max / 5) + 1)
+default                                          -&gt; STAY
+</code></pre>
+<p>Cases: improvement alone stays at STAY until a second test confirms. One missed session is not made up. A failed milestone test leaves the level unchanged. Regression: if both latest tests are below <code>floor(0.9 × (5 × (level - 1)))</code>, set level to <code>floor(max(latest two) / 5) + 1</code> after any active deload. Level 1 cannot regress; it raises the incline one step instead. At level 40, ADVANCE requires passing the final test, not the standard one.</p>
+<hr>
+<h1>PART F: Final 200-rep test</h1>
+<ul>
+<li><strong>Eligibility:</strong> level 40, confirmed max of 195 or more, readiness green, pain 1 or less, 7 days illness-free, one attempt per cycle.</li>
+<li><strong>Preparation:</strong> 7-day taper at 50% volume, last non-light session 96 h before, at least 7 h sleep, last meal 2–3 h before, usual time, same surface and depth marker.</li>
+<li><strong>Warm-up and rest:</strong> advanced warm-up, then 5 min rest.</li>
+<li><strong>Standard:</strong> same strict standard: hands under shoulders to 1.2× shoulder width; straight line head to heels (sag or pike over 10 cm is a no-rep); chest touches a 5 cm marker; elbows locked at the top; no bounce; at least 1.0 s per rep.</li>
+<li><strong>Pace:</strong> target 1.8–2.2 s/rep (about 27–33 reps/min), no faster than 1.8 s through rep 100. Splits recorded at 50, 100, 150, 200.</li>
+<li><strong>Pauses:</strong> top position only, arms locked, hands and toes only. Max 3 s each, 60 s total. Knee, belly, hand lift or shift ends the test. Bottom rests are not allowed.</li>
+<li><strong>Invalid reps</strong> are not counted; two in a row, or three in any 10 attempts, ends the test. Max duration 12 min.</li>
+<li><strong>Safety stop:</strong> any red flag, sharp joint pain of 5 or more, dizziness, vision change, numbness, or lost breathing control.</li>
+<li><strong>Complete:</strong> 200 valid reps, no invalidating event, ideally verified by a second counter or side-view video. Record date, valid reps, invalid count, pauses, duration, splits, RPE, pain.</li>
+<li>If failed: at least 21 days, reduce volume, repeat the cycle. Do not rehearse the full 200 in training.</li>
+</ul>
+<hr>
+<h1>PART G: Swift implementation notes (conceptual)</h1>
+<ul>
+<li><strong>Decoding:</strong> one <code>Program</code> struct decoded with <code>Codable</code> from the JSON. Use <code>CodingKeys</code> with snake_case conversion. Fields that can be absent (cluster, emom, load, hold, variation_param, cycle_weeks, test_protocol_ref) are optionals; all keys are always present, with <code>null</code>, so decoding is uniform.</li>
+<li><strong>Enums</strong> (with raw strings): <code>SessionType</code>, <code>SetScheme</code> (STRAIGHT, CLUSTER, EMOM, PACED, LONG_SET, ISOMETRIC), <code>RepRuleKind</code> (fixed, percent_of_max, rir_terminated), <code>Decision</code> (the six outputs), <code>TempoMode</code>, <code>Phase</code>.</li>
+<li><strong>Rep rule evaluation:</strong> <code>reps = clamp(floor(percent × currentMax), min, max)</code>; <code>rir_terminated</code> caps at <code>floor(cap_percent × currentMax)</code>.</li>
+<li><strong>Structs:</strong> <code>Level</code> (sessions, week_templates, cycle, rules), <code>Session</code> and <code>Block</code>, <code>WeekTemplate</code> and <code>DayEntry</code> (day, sessionId, volumeMultiplier), <code>TestProtocol</code>, <code>AdaptiveRule</code>.</li>
+<li><strong>User state:</strong> <code>UserState</code> (currentMax, level, cycleWeekIndex, volumeOffset, testHistory, deloadHistory, inclineHeight, weightedLoadPercentBW). <strong>SessionLog</strong> (blocks completed, rep counts, RIR, RPE, pain). <strong>TestResult</strong> (valid reps, invalid, pauses, duration, end condition). <strong>CheckIn</strong> (fatigue, recovery, sleep, pain, red flags).</li>
+<li><strong>Adaptive engine:</strong> a pure function <code>evaluate(state, inputs) -&gt; (Decision, Modifiers)</code> that walks <code>adaptive_algorithm.rules</code> in <code>precedence_order</code>. The <code>when</code> strings mirror the pseudocode above; implement them as typed Swift conditions and keep the JSON as documentation, or write a small expression parser.</li>
+<li><strong>Scheduling:</strong> generate dates from <code>cycle.pattern</code> and <code>week_templates</code>; apply <code>min_gap_after_test_hours</code> by shifting the whole template; apply <code>volume_multiplier</code> and deload modifiers when materializing sessions.</li>
+<li><strong>Safety first:</strong> evaluate red flags and pain before showing any session; never let a UI override R01–R04.</li>
+<li><strong>Test counting:</strong> the app should store rep timestamps if it counts for the user; validity checks that need judgment (depth, alignment) may rely on the user or video.</li>
+</ul>
+<hr>
+<h1>Quality control</h1>
+<p>Verified programmatically on the JSON: exactly 40 levels; ranges are 0–4, 5–9 … 195–199 with no gaps or overlaps; milestones 5…200 (level 40 = 200); every level has sessions, weekly templates, test, advancement, regression and recovery rules; all 40 level plans are distinct (hash check); the file parses with a standard JSON parser. Known limits: counts of &quot;valid&quot; reps still depend on honest self-reporting; progression speeds are not validated by trials; levels pass at a minimum of two test intervals, so realistic timelines are long (many months to years from low starting points).</p>
+
+</body></html>
